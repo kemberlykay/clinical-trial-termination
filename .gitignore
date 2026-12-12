@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+statsvenv/
+
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw registry download (about 600 MB, too large for GitHub) - recreated by the notebook's download cell
+trials_raw_*.json
+
+# Course material from ST5213 (lecturer's code) - remove this line only if you have permission to share it
+ST5213_helpers.py
